@@ -1,22 +1,22 @@
 # Financial Snapshot V2
 
-Competition-ready rebuild of the original Financial Snapshot app, focused on clarity and Monte Carlo forecasting.
+Rebuilt for the OpenAI x Handshake Codex Creator Challenge with a simple, demo-ready flow.
 
 ## Features
-- Editable assets, liabilities, monthly income, and monthly expenses with add/delete categories.
-- Current net worth and monthly savings calculation.
-- Monte Carlo net worth projection with conservative (p10), expected (p50), and optimistic (p90) outcomes.
+- Four focused tabs: **Forecast**, **Cash Flow**, **Balance Sheet**, **Goals**.
+- Editable assets, liabilities, monthly income, monthly expenses, and goal targets.
+- Net worth + monthly savings KPIs.
+- Monte Carlo forecast with conservative (p10), expected (p50), and optimistic (p90) outcomes.
 - Scenario presets: conservative, base, aggressive.
-- Demo sample dataset preloaded for immediate walkthroughs.
-- Local browser storage + JSON export for easy scenario saving.
+- Sample dataset preloaded and local browser storage persistence.
 
 ## Simulation assumptions
-- Annual returns are sampled from a normal distribution using a scenario-specific mean and volatility.
-- Contributions are monthly savings multiplied by 12 and applied each simulated year.
-- 2,000 simulation runs are used for smooth percentile estimates.
-- Reported outcomes are percentile bands (p10/p50/p90), not guarantees.
+- 2,000 Monte Carlo runs.
+- Annual portfolio return sampled via normal distribution from scenario mean/volatility.
+- Annual contributions = monthly savings × 12.
+- Output bands are percentiles, not guarantees.
 
-## How this differs from the reference app
-- Smaller surface area and simplified IA for student/early-career comprehension.
-- Updated, modern visual theme replacing the original gold-and-black-heavy styling.
-- More explicit explanation of forecast meaning and percentile interpretation.
+## V2 differences vs reference
+- New multi-tab structure for cleaner information hierarchy.
+- New two-tone modern theme (indigo/blue + violet accents), not the original white/gold-black feel.
+- Simplified UI focused on student and early-career understanding.
