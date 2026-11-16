@@ -1,0 +1,14 @@
+:root{font-family:Inter,system-ui,sans-serif;color:#eef2ff;background:linear-gradient(135deg,#0f172a,#1d4ed8)}
+body{margin:0}
+main{max-width:1100px;margin:0 auto;padding:22px}
+.hero h1{margin:0}.hero p{margin:.25rem 0 1rem;color:#bfdbfe}
+.card{background:#0b1224cc;border:1px solid #334155;border-radius:16px;padding:14px;margin-bottom:16px;box-shadow:0 6px 24px rgba(2,6,23,.35)}
+.tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{background:#172554;color:#dbeafe;border:1px solid #3b82f6}.tabs .active{background:#7c3aed;border-color:#c4b5fd}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row{display:flex;justify-content:space-between;align-items:center}
+.item{display:grid;grid-template-columns:2fr 1fr 1fr auto auto;gap:8px;margin:8px 0}
+.explain{color:#bfdbfe}
+input,select,button{padding:8px;border-radius:10px;border:1px solid #64748b;background:#0f172a;color:#e2e8f0}
+button{cursor:pointer}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.item{grid-template-columns:1fr 1fr 1fr auto auto}}
